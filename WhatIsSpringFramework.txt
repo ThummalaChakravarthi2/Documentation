@@ -1,0 +1,2 @@
+Spring Framework is an open-source, lightweight framework that provides comprehensive infrastructure support for building Java-based applications,
+focusing on making development easier, faster, and more maintainable through modular architecture and key features like dependency injection and aspect-oriented programming
