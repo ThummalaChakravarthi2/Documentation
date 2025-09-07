@@ -1,0 +1,5 @@
+IoC means Inversion of Control.
+It is a principle where the control of creating and managing objects is transferred from the programmer to the Spring Container.
+
+Normally in Java, you create objects yourself using new.
+But in Spring, the container (ApplicationContext/BeanFactory) creates and manages the objects (called Beans) for you
