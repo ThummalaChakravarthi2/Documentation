@@ -1,0 +1,1 @@
+Dependency Injection (DI) is a design pattern where an object’s dependencies are provided (injected) from outside, instead of the object creating them itself
